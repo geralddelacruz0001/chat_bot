@@ -1,0 +1,15 @@
+[
+  {
+    "action": "read_file",
+    "params": { "path": "file_deleter.py" }
+  },
+  {
+    "action": "run_script",
+    "params": {
+      "script": "file_deleter.py",
+      "args": [],
+      "confirm": true,
+      "interactive": true
+    }
+  }
+]

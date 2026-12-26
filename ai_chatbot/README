@@ -1,0 +1,7 @@
+chatbot_project/
+├── .env                      ← Configuration ng API Key (hindi dapat i-commit sa Git)
+├── .gitignore                ← Pipigilan ang .env at .venv na mai-upload
+├── requirements.txt          ← Listahan ng dependencies
+├── testing_gui.py            ← GUI test tool (inirerekomenda na patakbuhin muna)
+├── groq_chatbot.py           ← Terminal na chatbot
+└── simple_chatbot.py         ← Walang API, purong lokal na bersyon
